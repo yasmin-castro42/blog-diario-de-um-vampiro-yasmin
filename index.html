@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vampire Diaries - Mystic Falls Blog</title>
+    <style>
+        /* Importando fontes góticas do Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=IM+Fell+English+SC&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+
+           background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsRrr0hO3ql_2XD4inFuzW7-yPBcY3SID6L5Jo9nl8cw&s=10');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+            color: #e0e0e0;
+            font-family: 'Lora', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabeçalho com degradê escuro para dar contraste à imagem de fundo */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.95), rgba(12, 12, 13, 0.7));
+            border-bottom: 3px solid #660000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3.8rem;
+            color: #ffffff;
+            margin: 0;
+            letter-spacing: 6px;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9), 0 0 20px rgba(139, 0, 0, 0.6);
+        }
+
+        header p {
+            font-family: 'IM Fell English SC', serif;
+            font-size: 1.4rem;
+            color: #990000;
+            margin-top: 15px;
+            letter-spacing: 2px;
+        }
+
+        .main-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        /* Os posts têm um fundo semi-transparente escuro. 
+           Assim, mesmo se seu plano de fundo for claro, os textos continuam legíveis! */
+        .post-card {
+            background: rgba(15, 15, 15, 0.92);
+            border: 1px solid #222222;
+            border-top: 3px solid #7a0000;
+            border-radius: 4px;
+            padding: 40px;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+        }
+
+        .post-date {
+            font-size: 0.8rem;
+            color: #777777;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .post-title {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin: 0 0 20px 0;
+            border-bottom: 1px solid #333333;
+            padding-bottom: 10px;
+        }
+
+        .post-text {
+            line-height: 1.9;
+            color: #cccccc;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+
+        /* Espaço estilizado para as imagens internas de cada post */
+        .post-image-box {
+            width: 100%;
+            height: 400px;
+            background-color: #151516;
+            border: 1px solid #333333;
+            border-radius: 4px;
+            margin: 30px 0;
+            overflow: hidden;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        .post-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(15%) contrast(105%) brightness(90%);
+        }
+
+        /* Caixa de citações de Diário */
+        .diary-entry {
+            background: rgba(102, 0, 0, 0.15);
+            border-left: 3px solid #660000;
+            padding: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            color: #dfb3b3;
+            border-radius: 0 4px 4px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #444444;
+            font-size: 0.85rem;
+            background: rgba(0, 0, 0, 0.95);
+            border-top: 1px solid #222222;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MYSTIC FALLS</h1>
+        <p>Querido Diário... Escrevo para não esquecer quem eu sou.</p>
+    </header>
+
+    <div class="main-container">
+        
+        <article class="post-card">
+            <div class="post-date">30 de Junho // Diário de Elena</div>
+            <h2 class="post-title">O Perigo do Sangue e do Passado</h2>
+            <p class="post-text">Sinto que estou vivendo a vida de outra pessoa. Quando olho nos olhos de Stefan, vejo séculos de segredos guardados. E quando Damon aparece na névoa, tudo o que parecia seguro simplesmente desmorona.</p>
+            
+            <div class="diary-entry">
+                "A pior sensação é saber que você não pode salvar quem você ama."
+            </div>
+
+            <div class="post-image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiMwaxNLJoggGoDDaS98KxqxwhvXSJOG4L991-g6ivfw&s=10" alt="Vibe de TVD">
+            </div>
+
+            <p class="post-text">A verbena já não é suficiente para nos proteger do que está trancado na tumba antiga da igreja destruída.</p>
+        </article>
+
+        <article class="post-card">
+            <div class="post-date">28 de Junho // Mistérios</div>
+            <h2 class="post-title">A Mansão Salvatore e os Corvos</h2>
+            <p class="post-text">Há um corvo que me persegue desde o cemitério. Stefan diz que é apenas um animal, mas sinto uma presença inteligente atrás daqueles olhos escuros. A noite em Mystic Falls nunca mais será silenciosa.</p>
+            
+            <div class="post-image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9C4ZH437MqF1OxWkbbTbCGQXVquBebGYQmi19jn3vkw&s=10" alt="Névoa Sombria">
+            </div>
+        </article>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 The Vampire Diaries Blog. "Family above all."</p>
+    </footer>
+
+</body>
+</html>
